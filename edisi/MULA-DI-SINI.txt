@@ -1,0 +1,23 @@
+ONE MAN COMPANY  /  BACAAN PERTAMA
+
+1. Ekstrak ZIP. Buka OMC-Dari-Kosong-R7.pdf. Ini versi gabungan sepuluh buku R7. Jika anda mahu membaca berasingan, pilih fail R7-00 hingga R7-09. Kandungannya sama.
+2. Buka Latihan/Projek-Saya.txt atau gunakan kertas. Gunakan satu nota yang sama. Contoh-Irfan.txt menunjukkan jawapan contoh. Arahan.txt mengumpulkan arahan setiap buku.
+3. Untuk Buku 03, buka Latihan/Web/index.html dan Latihan/Kaunter.html pada komputer. Gunakan pelayar dan lokasi fail yang sama sehingga akhir. Jika rekod kosong, masukkan dua tiket semula dan tandakan R001 siap dibayar mulai Buku 04. Fail contoh tidak menghantar data ke pelanggan. Simpan salinan nota sendiri.
+
+4. Buku 03, halaman 4–9 ialah latihan teras. Halaman 10–22 memperkenalkan GitHub, Codex, Vercel, Supabase dan Drive. Fail Laman.html di luar folder Web ialah versi rujukan lama. Hanya Web/index.html perlu diterbitkan untuk projek latihan. Jangan terbitkan Kaunter.html.
+5. Sambungan Supabase diuji dengan API simulasi sahaja. Gunakan projek latihan kosong, akaun khas dan data rekaan. Jangan masukkan rahsia dalam repo. Anda perlu menguji log masuk, RLS dua akaun dan bacaan sebenar sebelum mempertimbangkan sebarang penggunaan sebenar. Angka disimpan sebagai ringkasan. Sistem tidak menyegerakkan tiket antara peranti. Muat naik Drive dilakukan sendiri. Tiada jemputan atau bayaran automatik.
+6. Dalam edisi gabungan, gunakan penanda buku PDF untuk ke tajuk. Angka rujukan dalam teks ikut nombor dalam setiap buku. Hujung setiap buku mengandungi ujian kefahaman.
+
+SELEPAS BACAAN PERTAMA
+Folder Rujukan ialah perpustakaan R5 asal. Ia mengandungi latihan tambahan dengan nombor halaman serta data simulasi tersendiri. Jangan campurkan angka latihan berbeza. Gunakan hanya kaunter dalam Latihan untuk mengikuti kisah Irfan. Untuk menerapkan pada bisnes lain, buka PDF rujukan nombor sama. Pilih satu halaman sahaja mengikut model perniagaan anda. PDF 4 tempahan, 5 servis, 6 runcit, 7 digital, 8 platform. Untuk latihan lanjutan, rujuk kedudukan halaman PDF dalam pembaca fail, seperti di bawah.
+
+Buku 00   /   Halaman PDF 16–23 · Asas ChatGPT dan profil
+Buku 01   /   Halaman PDF 28–30 · Bandingkan idea
+Buku 02   /   Halaman PDF 27–32 · Studio jenama
+Buku 03   /   Halaman PDF 23–29 · Sistem kaunter dan Sheets
+Buku 04   /   Halaman PDF 33–39 · Rekod terimaan
+Buku 05   /   Halaman PDF 33–34 · Automasi syif
+Buku 06   /   Halaman PDF 28–35 · Kalendar dan kempen
+Buku 07   /   Halaman PDF 20–22 · Izin susulan
+Buku 08   /   Halaman PDF 32–36 · Arkib dokumen
+Buku 09   /   Halaman PDF 32–35 · Latihan pasukan

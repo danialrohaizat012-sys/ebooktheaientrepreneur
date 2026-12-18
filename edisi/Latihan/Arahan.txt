@@ -1,0 +1,41 @@
+00   ChatGPT
+Saya ada dua jam pada Sabtu dan tahu memeriksa konsol. Orang bertanya sama ada esok boleh siap. Saya belum tahu punca kerosakan atau caj. Asingkan fakta dan perkara belum pasti. Kemudian draf balasan dua ayat tanpa menjanjikan masa siap.
+
+01   ChatGPT
+Berdasarkan nota saya, beri dua idea yang boleh diuji minggu ini. Bagi setiap idea, nyatakan siapa menghadapi masalah, apa yang saya serahkan dan cara menguji tanpa belanja besar. Bezakan andaian dengan bukti. Tanya jika kemahiran saya belum jelas.
+
+02   ChatGPT
+Saya menawarkan pemeriksaan konsol RM29 seunit. Pembaikan berasingan. Beri tiga nama kerja dan satu tajuk bagi setiap nama. Kemudian jadi pembaca yang skeptikal. Nyatakan salah faham yang mungkin berlaku dan betulkan tajuk itu.
+
+03   ARAHAN 01   /   PELAN LAMAN
+Saya menawarkan pemeriksaan RM29 seunit. Reka satu laman telefon dengan input model wajib dan 1 hingga 3 unit bulat. Sediakan draf pertanyaan tanpa menghantar data. Jelaskan susunan skrin dan beri ujian untuk 0, 2, 4, 1.5 dan model kosong.
+
+03   ARAHAN 02   /   PERUBAHAN KECIL
+Ubah index.html sahaja. Tambah teks “Anggaran sahaja. Slot disahkan oleh pemilik.” di bawah harga. Kekalkan RM29 dan had 1 hingga 3. Uji dua unit serta empat unit. Tunjukkan perubahan dan nyatakan ujian yang belum dijalankan.
+
+03   ARAHAN 03   /   CARI SUMBER
+Cari Rintis-S01-Sebelum.txt dalam folder Rintis Latihan di Google Drive. Beri pautan fail jika tersedia. Senaraikan ID, unit, nilai dan status setiap tiket. Kira wang diterima hanya untuk status Selesai. Jika fail tidak dapat dibaca, beritahu saya dan jangan teka.
+
+03   ARAHAN 04   /   BANDINGKAN
+Buka Rintis-S01-Sebelum.txt dan Rintis-S01-Selepas.txt. Banding mengikut ID tiket. Ini dua versi syif yang sama. Tunjukkan perubahan status, beza terimaan dan kerja yang masih menunggu. Jika satu fail tiada, hentikan perbandingan.
+
+03   ARAHAN 05   /   BANTUAN
+Saya jangka ___. Saya nampak ___. Langkah terakhir yang berjaya ialah ___. Beri satu ujian kecil yang tidak mengubah data. Tunggu keputusan saya sebelum mencadangkan langkah kedua.
+
+04   ChatGPT
+Semak kiraan saya. R001 dua unit RM29 setiap satu, siap dan dibayar. R002 satu unit RM29 belum mula, belum dibayar. Bahan RM4 seunit siap. Asingkan nilai tempahan, wang masuk dan baki selepas bahan. Terangkan setiap beza.
+
+05   ChatGPT
+Saya ada lima kit bebas dan 60 minit yang belum diperuntukkan. Setiap unit perlu satu kit dan 20 minit. Pelanggan minta empat unit. Tulis keputusan dan pilihan jika saya simpan 20 minit untuk kelewatan. Jangan sahkan slot.
+
+06   ChatGPT
+Tukar soalan “Kalau tengok dahulu kena bayar?” kepada skrip video 15 saat dan teks poster. Kekalkan harga pemeriksaan RM29 seunit, pembaikan berasingan dan tindakan semak slot. Jangan gambarkan mesin pelanggan atau jaminan pulih.
+
+07   ChatGPT
+Jadi pelanggan yang bertanya “Kalau tak boleh baiki, kenapa kena bayar?” Tanya satu soalan dan tunggu saya jawab. Selepas itu semak sama ada saya menjelaskan caj RM29, hasil pemeriksaan dan izin untuk kerja tambahan.
+
+08   ChatGPT
+Saya ada satu tiket R001 dengan bayaran RM58. Unit A datang dengan satu kabel, unit B tanpa aksesori. Bina jadual serahan tanpa lajur wang. Kemudian sediakan satu baris bayaran berasingan. Terangkan cara mengecam rekod berganda.
+
+09   ChatGPT
+Sediakan tiga situasi latihan untuk pembantu kaunter. Uji barang tanpa kabel, pelanggan menunjukkan tangkapan skrin bayaran dan permintaan pembaikan tambahan. Bagi setiap situasi tulis tindakan dibenarkan, tindakan dilarang dan siapa yang perlu dirujuk.

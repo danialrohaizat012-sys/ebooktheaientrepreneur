@@ -1,0 +1,31 @@
+PROJEK IRFAN   /   SIMULASI
+
+00   Bermula dengan sehelai nota
+Saya boleh memeriksa konsol selama 120 minit pada Sabtu. Saya belum tahu punca kerosakan atau berapa lama pembaikan mengambil masa.
+
+01   Dari kemahiran kepada tawaran
+Pemilik konsol yang bimbang tentang caj tambahan. RM29 seunit untuk pemeriksaan dan penerangan hasil. Pembaikan dan alat ganti berasingan. Harga ini masih andaian.
+
+02   Apa orang fikir mereka beli?
+Rintis. Pemeriksaan konsol RM29 seunit. Beritahu model untuk semak slot. Jangan janjikan pasti pulih.
+
+03   Dari kad kepada kaunter
+Satu unit ialah satu konsol. R001 dua unit daripada Video, R002 satu unit daripada Poster. Tiga unit keseluruhan.
+
+04   Mengapa RM87 jadi RM58?
+Tempahan RM87. Hanya R001 siap dibayar RM58. Selepas RM8 bahan, sumbangan RM50. R002 menunggu.
+
+05   Berapa lagi boleh diterima?
+Lima kit bebas. Masa belum diperuntukkan 60 minit. Maksimum tiga unit lagi, atau dua jika saya simpan 20 minit.
+
+06   Pelanggan datang dari mana?
+Video RM58 diterima. Poster RM0 setakat ini. Tunggu status R002 dan kumpulkan lebih banyak data sebelum membandingkan.
+
+07   Apabila orang bertanya harga
+Jika tidak boleh dibaiki, adakah perlu bayar? Ya, RM29 untuk pemeriksaan. Tiada kerja tambahan tanpa izin.
+
+08   Dua konsol, satu bayaran
+R001-A bersama kabel. R001-B tanpa aksesori. Kedua-duanya dirujuk kepada satu bayaran RM58.
+
+09   Bila wajar serahkan kerja?
+Pembantu catat aksesori. Juruteknik sahkan kerja. Pemilik sahkan wang. Esok saya akan uji sama ada orang lain boleh mengisi log dengan betul.
